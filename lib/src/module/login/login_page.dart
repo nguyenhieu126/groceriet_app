@@ -1,6 +1,6 @@
 import "package:flutter/material.dart";
-import "package:groceriet_app/src/module/home/home_page.dart";
 import "package:groceriet_app/src/module/login/signup_page.dart";
+import "package:groceriet_app/src/module/product/product_detail_page.dart";
 
 class LoginPage extends StatefulWidget {
   @override
@@ -201,7 +201,7 @@ class _LoginPageState extends State<LoginPage> {
       if (!_isValidEmail && !_isValidPassword) {
         Navigator.push(
           context,
-          MaterialPageRoute(builder: (context) => HomePage()),
+          MaterialPageRoute(builder: (context) => ProductDetailPage()),
         );
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
